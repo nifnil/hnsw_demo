@@ -1,0 +1,53 @@
+.hv {
+  font:
+    14px system-ui,
+    sans-serif;
+  color: #dbeafe;
+  background: #101827;
+  padding: 16px;
+  border-radius: 12px;
+}
+.hv-toolbar {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.hv select,
+.hv input,
+.hv button {
+  font: inherit;
+  color: inherit;
+  background: #243247;
+  border: 1px solid #53647a;
+  border-radius: 5px;
+  padding: 5px;
+}
+.hv input[type="number"] {
+  width: 65px;
+}
+.hv canvas {
+  display: block;
+  width: 100%;
+  height: min(70vh, 700px);
+  min-height: 300px;
+  touch-action: none;
+  cursor: crosshair;
+  border: 1px solid #53647a;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.hv pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #19263a;
+  padding: 12px;
+  border-radius: 6px;
+}
+.hv-legend {
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 8px;
+  color: #b9c9dd;
+}
